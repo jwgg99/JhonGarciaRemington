@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Metiqueta esencial para el diseño responsivo (adaptable a móviles) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>The Knight | Tienda de Ropa</title>
+    
+    <!-- Enlace al archivo CSS externo donde están todos los estilos visuales -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABECERA PRINCIPAL (HEADER) Y MENÚ DE NAVEGACIÓN -->
+    <header class="header">
+        <!-- Logo de la tienda -->
+        <img src="img/KNIGHT.png" alt="Logo The Knight" class="logo-img">
+        <img src="img/cabecera.jpg" alt="cabecera" class="cabecera-img">
+    
+        <!-- Etiqueta <nav> define la sección de navegación principal -->
+        <nav class="nav-links">
+            <!-- Enlace ancla que lleva a la sección con id="inicio" -->
+            <a href="#inicio">Inicio</a>
+            
+            <!-- Contenedor del menú desplegable -->
+            <div class="dropdown">
+                <!-- Botón principal del menú desplegable -->
+                <a href="#productos">Catálogo ▾</a>
+                
+                <!-- Submenú oculto que aparece al pasar el mouse -->
+                <div class="dropdown-content">
+                    <a href="#camisas">Camisas</a>
+                    <a href="#pantalones">Pantalones</a>               
+                    <a href="#zapatos">Zapatos</a>
+                    <a href="#gorras">Gorras</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- SECCIÓN HERO (PORTADA / BANNER PRINCIPAL) -->
+    <section class="hero" id="inicio">
+        <!-- Contenedor para aplicar estilos Flexbox y alinear la imagen con el texto -->
+        <div class="hero-content">
+            <img src="img/portada1.jpg" alt="Nueva Colección">
+            <h1>Nueva Colección de Temporada</h1>
+        </div>
+    </section>
+
+
+    <!-- ECCIÓN PRINCIPAL DEL CATÁLOGO DE PRODUCTOS -->
+    <section class="productos" id="productos">
+        
+        <!-- CATEGORÍA: CAMISA --- -->
+        <!-- El id="camisas" conecta con el submenú correspondiente -->
+        <h2 id="camisas">Camisas</h2>
+        <!-- Contenedor que utiliza CSS Grid para organizar las tarjetas en una cuadrícula -->
+        <div class="grid-productos">
+            
+            <!-- Tarjeta individual de un producto -->
+            <div class="tarjeta-producto">
+                <img src="img/camisa1.png" class="producto-img" alt="Camisa básica café">
+                <h3>Camisa básica café</h3>
+                <p class="precio">$40.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/camisa2.jpg" class="producto-img" alt="Camisa básica negra">
+                <h3>Camisa básica negra</h3>
+                <p class="precio">$45.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/camisa3.jpg" class="producto-img" alt="Camisa manga larga">
+                <h3>Camisa manga larga</h3>
+                <p class="precio">$60.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/camisa4.jpg" class="producto-img" alt="Chaqueta impermeable">
+                <h3>Chaqueta impermeable</h3>
+                <p class="precio">$100.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </div>
+
+        <!-- CATEGORÍA: PANTALONES -->
+        <h2 id="pantalones">Pantalones</h2>
+        <div class="grid-productos">
+             <div class="tarjeta-producto">
+                <img src="img/Pantalon1.jpg" class="producto-img" alt="Pantalón deportivo">
+                <h3>Pantalón deportivo</h3>
+                <p class="precio">$100.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/Pantalon2.jpg" class="producto-img" alt="Jeans clásicos azules">
+                <h3>Jeans clásicos azules</h3>
+                <p class="precio">$200.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/Pantalon3.jpg" class="producto-img" alt="Pantalón corto">
+                <h3>Pantalón corto</h3>
+                <p class="precio">$120.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/Pantalon4.jpg" class="producto-img" alt="Pantalón negro">
+                <h3>Pantalón negro</h3>
+                <p class="precio">$230.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </div>
+
+         <!-- CATEGORÍA: ZAPATOS -->
+         <h2 id="zapatos">Zapatos</h2>
+        <div class="grid-productos">
+             <div class="tarjeta-producto">
+                <img src="img/zapato1.png" class="producto-img" alt="Nike blancas">
+                <h3>Nike blancas</h3>
+                <p class="precio">$250.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/zapato2.png" class="producto-img" alt="Reebok blancas">
+                <h3>Reebok blancas</h3>
+                <p class="precio">$150.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/zapato3.png" class="producto-img" alt="Adidas cafés">
+                <h3>Adidas cafés</h3>
+                <p class="precio">$200.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/zapato4.png" class="producto-img" alt="Nike azul oscuro">
+                <h3>Nike azul oscuro</h3>
+                <p class="precio">$350.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </div>
+
+         <!-- CATEGORÍA: GORRAS -->
+         <h2 id="gorras">Gorras</h2>
+        <div class="grid-productos">
+             <div class="tarjeta-producto">
+                <img src="img/gorra1.jpg" class="producto-img" alt="Gorra básica">
+                <h3>Gorra básica</h3>
+                <p class="precio">$25.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/gorra2.jpg" class="producto-img" alt="Gorra azul">
+                <h3>Gorra azul</h3>
+                <p class="precio">$45.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/gorra3.jpg" class="producto-img" alt="Gorra negra">
+                <h3>Gorra negra</h3>
+                <p class="precio">$120.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="img/gorra4.jpg" class="producto-img" alt="Gorra café NY">
+                <h3>Gorra café NY</h3>
+                <p class="precio">$35.000</p>
+                <button class="btn-agregar">Añadir al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="footer">
+        <p>&copy; 2026 The Knight. Todos los derechos reservados.</p>
+    </footer>
+    
+    <!-- ELEMENTOS FLOTANTES-->  
+    <a href="#" class="btn-subir">⬆</a>
+
+</body>
+</html>
